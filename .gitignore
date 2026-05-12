@@ -1,0 +1,6 @@
+node_modules
+dist
+chats/*
+!chats/.gitkeep
+.cache
+.DS_Store
