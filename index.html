@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ideas</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>ideas</h1>
+      <div class="filters">
+        <button data-filter="all" class="active">all</button>
+        <button data-filter="image">images</button>
+        <button data-filter="video">videos</button>
+        <button data-filter="link">links</button>
+        <button data-filter="text">notes</button>
+      </div>
+    </header>
+    <main id="grid"></main>
+    <div id="empty" hidden>No items yet. Drop a WhatsApp export into <code>chats/</code> and run <code>npm run build</code>.</div>
+    <script src="app.js"></script>
+  </body>
+</html>
